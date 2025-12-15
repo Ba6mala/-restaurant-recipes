@@ -137,7 +137,6 @@ main .box .card .textCard {
     flex-direction: column;
     justify-content: center;
     gap: 15px;
-    width: 70%;
 }
 
 main .box .card .textCard p span {
