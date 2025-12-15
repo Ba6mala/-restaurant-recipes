@@ -1,0 +1,159 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    max-width: 100svw;
+    min-height: 100svh;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 90px 1fr 70px;
+    grid-template-areas: 
+    "header header"
+    "main main"
+    "footer footer"
+    ;
+}
+
+header {
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    align-items: center;
+    grid-area: header;
+}
+
+header nav ul {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+header a {
+    color: white;
+    transition: 0.05s;
+}
+
+header nav a:hover {
+    color: #bb4d00;
+    transform: scale(0.5);
+}
+
+@media (max-width: 668px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    align-items: center;
+    grid-area: main;
+
+}
+
+main .text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+main .text p {
+    text-align: center;
+}
+
+main .text input {
+    width: 80%;
+    border: 1px solid #bb4d00;
+    padding: 18px 10px;
+    border-radius: 10px;
+
+}
+
+main .boxG {
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+
+main .boxG h3 {
+    color: #973c00;
+}
+
+main .boxG .box {
+    padding: 20px 0px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-content: center;
+    justify-content: center;
+}
+
+main .box .card {
+    padding: 20px 10px;
+    display: flex;
+    gap: 20px;
+    align-content: center;
+    justify-content: center;
+    border-bottom: 2px solid #bb4d00;
+}
+
+@media (max-width: 768px) {
+    main .card {
+        flex-direction: column;
+        padding: 10px;
+    }
+    main .box .card img {
+        width: 50%;
+        margin: auto;
+    }
+}
+
+main .box .card img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+}
+
+main .box .card .textCard {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+    width: 70%;
+}
+
+main .box .card .textCard p span {
+    font-weight: bold;
+}
+
+main .box .card .textCard a {
+    color: #bb4d00;
+}
+
+footer {
+    background-color: black;
+    padding: 30px;
+    color: white;
+    text-align: center;
+    unicode-bidi: isolate;
+    display: block;
+    grid-area: footer;
+}
